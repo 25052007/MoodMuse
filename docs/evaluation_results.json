@@ -1,0 +1,315 @@
+{
+  "k": 10,
+  "movie_catalog_size": 9733,
+  "music_catalog_size": 8640,
+  "num_benchmark_queries": 12,
+  "modes": {
+    "semantic": {
+      "precision@10": 0.2833,
+      "recall@10": 0.0133,
+      "ndcg@10": 0.3008,
+      "intra_list_diversity": 0.4495,
+      "unique_items": 114,
+      "catalog_coverage": 0.0117,
+      "latency_ms_mean": 38.05,
+      "latency_ms_p50": 38.07,
+      "latency_ms_p95": 47.08,
+      "per_query": [
+        {
+          "query": "rainy evening romance and longing",
+          "p@10": 0.2,
+          "ndcg@10": 0.3149,
+          "top3": [
+            "In the Mood For Love (Fa yeung nin wa)",
+            "3-Iron (Bin-jip)",
+            "Prelude to a Kiss"
+          ]
+        },
+        {
+          "query": "nostalgia and childhood memories",
+          "p@10": 0.2,
+          "ndcg@10": 0.359,
+          "top3": [
+            "Now and Then",
+            "Tape",
+            "Brighton Beach Memoirs"
+          ]
+        },
+        {
+          "query": "something peaceful but melancholic",
+          "p@10": 0.2,
+          "ndcg@10": 0.1884,
+          "top3": [
+            "Mood Indigo (L'\u00e9cume des jours)",
+            "In a Lonely Place",
+            "Lovely & Amazing"
+          ]
+        },
+        {
+          "query": "movies about ambition and self-discovery",
+          "p@10": 0.1,
+          "ndcg@10": 0.0784,
+          "top3": [
+            "The Century of the Self",
+            "Johnny Eager",
+            "Icicle Thief, The (Ladri di saponette)"
+          ]
+        },
+        {
+          "query": "dark psychological mystery and twist endings",
+          "p@10": 0.1,
+          "ndcg@10": 0.1389,
+          "top3": [
+            "Insidious",
+            "The Machinist",
+            "Stir of Echoes"
+          ]
+        },
+        {
+          "query": "surreal dreamlike sci-fi and reality",
+          "p@10": 0.0,
+          "ndcg@10": 0.0,
+          "top3": [
+            "Meshes of the Afternoon",
+            "Dreamscape",
+            "Final Fantasy: The Spirits Within"
+          ]
+        },
+        {
+          "query": "heartwarming animated family friendship",
+          "p@10": 0.1,
+          "ndcg@10": 0.0734,
+          "top3": [
+            "Lovely & Amazing",
+            "A Home at the End of the World",
+            "The Family Stone"
+          ]
+        },
+        {
+          "query": "gritty crime drama and redemption",
+          "p@10": 0.2,
+          "ndcg@10": 0.142,
+          "top3": [
+            "Swelter",
+            "Redemption (Hummingbird)",
+            "Sorrow"
+          ]
+        },
+        {
+          "query": "high-stakes space exploration adventure",
+          "p@10": 0.9,
+          "ndcg@10": 0.9337,
+          "top3": [
+            "20 Million Miles to Earth",
+            "Deep Impact",
+            "The American Astronaut"
+          ]
+        },
+        {
+          "query": "bittersweet coming-of-age friendship",
+          "p@10": 0.1,
+          "ndcg@10": 0.1389,
+          "top3": [
+            "The Broken Hearts Club",
+            "Lost and Delirious",
+            "I Love You, I Love You Not"
+          ]
+        },
+        {
+          "query": "music jazz rock band obsession",
+          "p@10": 0.7,
+          "ndcg@10": 0.7001,
+          "top3": [
+            "All That Jazz",
+            "Still Crazy",
+            "Ex Drummer"
+          ]
+        },
+        {
+          "query": "war survival courage and sacrifice",
+          "p@10": 0.6,
+          "ndcg@10": 0.5423,
+          "top3": [
+            "Red Dawn",
+            "The Great Raid",
+            "Unbroken"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "precision@10": 0.4833,
+      "recall@10": 0.0361,
+      "ndcg@10": 0.5267,
+      "intra_list_diversity": 0.4776,
+      "unique_items": 109,
+      "catalog_coverage": 0.0112,
+      "latency_ms_mean": 57.96,
+      "latency_ms_p50": 57.9,
+      "latency_ms_p95": 64.18,
+      "per_query": [
+        {
+          "query": "rainy evening romance and longing",
+          "p@10": 0.3,
+          "ndcg@10": 0.4252,
+          "top3": [
+            "In the Mood For Love (Fa yeung nin wa)",
+            "Before Sunrise",
+            "3-Iron (Bin-jip)"
+          ]
+        },
+        {
+          "query": "nostalgia and childhood memories",
+          "p@10": 0.6,
+          "ndcg@10": 0.702,
+          "top3": [
+            "Now and Then",
+            "Tape",
+            "The Butterfly Effect"
+          ]
+        },
+        {
+          "query": "something peaceful but melancholic",
+          "p@10": 0.4,
+          "ndcg@10": 0.492,
+          "top3": [
+            "In the Mood For Love (Fa yeung nin wa)",
+            "Life Is Beautiful (La Vita \u00e8 bella)",
+            "Breathless (\u00c0 bout de souffle)"
+          ]
+        },
+        {
+          "query": "movies about ambition and self-discovery",
+          "p@10": 0.5,
+          "ndcg@10": 0.5645,
+          "top3": [
+            "American Movie",
+            "The Century of the Self",
+            "The Ides of March"
+          ]
+        },
+        {
+          "query": "dark psychological mystery and twist endings",
+          "p@10": 0.5,
+          "ndcg@10": 0.5233,
+          "top3": [
+            "The Machinist",
+            "Stir of Echoes",
+            "Insidious"
+          ]
+        },
+        {
+          "query": "surreal dreamlike sci-fi and reality",
+          "p@10": 0.4,
+          "ndcg@10": 0.3281,
+          "top3": [
+            "Final Fantasy: The Spirits Within",
+            "Meshes of the Afternoon",
+            "Inception"
+          ]
+        },
+        {
+          "query": "heartwarming animated family friendship",
+          "p@10": 0.3,
+          "ndcg@10": 0.2528,
+          "top3": [
+            "A Home at the End of the World",
+            "Lovely & Amazing",
+            "Mary and Max"
+          ]
+        },
+        {
+          "query": "gritty crime drama and redemption",
+          "p@10": 0.5,
+          "ndcg@10": 0.5518,
+          "top3": [
+            "The Shawshank Redemption",
+            "Swelter",
+            "Felon"
+          ]
+        },
+        {
+          "query": "high-stakes space exploration adventure",
+          "p@10": 0.9,
+          "ndcg@10": 0.9149,
+          "top3": [
+            "2001: A Space Odyssey",
+            "Explorers",
+            "Treasure Planet"
+          ]
+        },
+        {
+          "query": "bittersweet coming-of-age friendship",
+          "p@10": 0.2,
+          "ndcg@10": 0.3301,
+          "top3": [
+            "Mary and Max",
+            "Punch-Drunk Love",
+            "Lost and Delirious"
+          ]
+        },
+        {
+          "query": "music jazz rock band obsession",
+          "p@10": 0.6,
+          "ndcg@10": 0.6333,
+          "top3": [
+            "All That Jazz",
+            "Still Crazy",
+            "Ex Drummer"
+          ]
+        },
+        {
+          "query": "war survival courage and sacrifice",
+          "p@10": 0.6,
+          "ndcg@10": 0.6023,
+          "top3": [
+            "Saving Private Ryan",
+            "Lone Survivor",
+            "Red Dawn"
+          ]
+        }
+      ]
+    }
+  },
+  "similar_items_genre_jaccard@5": 0.5468,
+  "music_benchmark": {
+    "queries": 6,
+    "unique_tracks": 58,
+    "intra_list_diversity": 0.3151,
+    "latency_ms_mean": 64.51,
+    "latency_ms_p95": 71.08
+  },
+  "sample_cross_modal_toy_story": [
+    {
+      "id": 1859,
+      "title": "KGRec Track #1859",
+      "score": 0.553,
+      "tags": [
+        "beautiful",
+        "eels",
+        "avond",
+        "the word genius"
+      ]
+    },
+    {
+      "id": 2666,
+      "title": "KGRec Track #2666",
+      "score": 0.5219,
+      "tags": [
+        "dance",
+        "kill me",
+        "pop",
+        "doctor who"
+      ]
+    },
+    {
+      "id": 8118,
+      "title": "KGRec Track #8118",
+      "score": 0.5217,
+      "tags": [
+        "indietronica",
+        "indie pop"
+      ]
+    }
+  ]
+}

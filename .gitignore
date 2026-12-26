@@ -1,0 +1,54 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local SQLite database (user state & cached artwork)
+data/moodmuse.db
+data/moodmuse.db-*
+data/.eval*.db
+
+# Large raw downloaded archives (preserve data/raw/ml-latest-small README/license references)
+data/raw/kgrec-music/*.zip
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+# Generated ML artifacts
+*.faiss
+*.index
+*.npy
+*.npz
+
+# Logs
+*.log
+
+
+# Downloaded music dataset
+data/raw/kgrec-music/
+
+# Generated embeddings and search indexes
+embeddings/
+indexes/
+
+# Generated datasets and catalogues
+data/processed/*.csv
+
+# Downloaded MovieLens dataset (keep its README)
+data/raw/ml-latest-small/*
+!data/raw/ml-latest-small/README.txt
